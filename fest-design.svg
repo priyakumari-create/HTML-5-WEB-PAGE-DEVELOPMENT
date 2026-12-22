@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Creative design and web studio showcase illustration">
+  <defs>
+    <linearGradient id="tg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#881337"/>
+      <stop offset="100%" stop-color="#be123c"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#tg2)"/>
+  <rect x="112" y="96" width="416" height="224" rx="16" fill="#fff1f2"/>
+  <rect x="140" y="124" width="170" height="168" rx="10" fill="#fecdd3"/>
+  <circle cx="225" cy="186" r="38" fill="#fb7185"/>
+  <rect x="160" y="242" width="130" height="12" rx="6" fill="#be123c"/>
+  <rect x="176" y="264" width="98" height="10" rx="5" fill="#f43f5e"/>
+  <rect x="334" y="124" width="166" height="72" rx="10" fill="#0d9488"/>
+  <rect x="334" y="212" width="166" height="80" rx="10" fill="#f59e0b"/>
+  <circle cx="368" cy="160" r="14" fill="#ccfbf1"/>
+  <rect x="394" y="152" width="84" height="10" rx="5" fill="#ffffff"/>
+  <rect x="356" y="236" width="122" height="10" rx="5" fill="#fef3c7"/>
+  <rect x="356" y="256" width="86" height="10" rx="5" fill="#fffbeb"/>
+  <text x="320" y="56" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#fff1f2" letter-spacing="2">DESIGNATHON &amp; UI EXPO</text>
+</svg>

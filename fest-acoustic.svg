@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Acoustic evening stage under warm glowing lights">
+  <defs>
+    <linearGradient id="tg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="55%" stop-color="#115e59"/>
+      <stop offset="100%" stop-color="#134e4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#tg1)"/>
+  <circle cx="320" cy="210" r="140" fill="#fde68a" opacity="0.16"/>
+  <circle cx="320" cy="210" r="95" fill="#fbbf24" opacity="0.18"/>
+  <path d="M0 90 Q160 155 320 95 T640 90" fill="none" stroke="#fde047" stroke-width="2.5" stroke-dasharray="6,6"/>
+  <g fill="#fef08a">
+    <circle cx="90" cy="116" r="7"/><circle cx="170" cy="126" r="7"/><circle cx="250" cy="114" r="7"/>
+    <circle cx="390" cy="76" r="7"/><circle cx="470" cy="68" r="7"/><circle cx="550" cy="78" r="7"/>
+  </g>
+  <rect x="0" y="295" width="640" height="105" fill="#042f2e"/>
+  <rect x="0" y="295" width="640" height="6" fill="#f59e0b"/>
+  <!-- Guitar silhouette -->
+  <ellipse cx="320" cy="252" rx="28" ry="34" fill="#1c1917"/>
+  <ellipse cx="320" cy="210" rx="18" ry="20" fill="#1c1917"/>
+  <rect x="315" y="135" width="10" height="68" rx="3" fill="#1c1917"/>
+  <circle cx="320" cy="242" r="9" fill="#f59e0b"/>
+  <text x="200" y="175" font-family="sans-serif" font-size="40" fill="#fef3c7">&#9835;</text>
+  <text x="420" y="160" font-family="sans-serif" font-size="46" fill="#fde68a">&#9834;</text>
+  <text x="320" y="54" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#fef3c7" letter-spacing="2">ACOUSTIC EVE</text>
+</svg>
